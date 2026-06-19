@@ -1,0 +1,6 @@
+{
+    "classifier__learning_rate": "adaptive",
+    "classifier__hidden_layer_sizes": "(100,)",
+    "classifier__alpha": "0.0001",
+    "classifier__activation": "tanh"
+}

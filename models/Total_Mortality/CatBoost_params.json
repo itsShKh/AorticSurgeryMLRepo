@@ -1,0 +1,6 @@
+{
+    "classifier__learning_rate": "0.05",
+    "classifier__l2_leaf_reg": "3",
+    "classifier__iterations": "200",
+    "classifier__depth": "4"
+}

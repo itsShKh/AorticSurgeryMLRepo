@@ -1,0 +1,76 @@
+Variable,Coef,OR,OR_95CI_Lower,OR_95CI_Upper,P-Value
+Involvement in arch_Seen,1.7014,5.481,1.971,15.246,0.0011
+Blood Group_O,1.6487,5.2,1.791,15.094,0.0024
+Age,-0.0302,0.97,0.945,0.997,0.0272
+Hypertension_Yes,-0.9253,0.396,0.168,0.935,0.0345
+Distal Procedure_Ascending + Arch,-1.2993,0.273,0.071,1.052,0.0592
+Creatinine,0.7186,2.052,0.867,4.857,0.1022
+Blood Group_B,0.9163,2.5,0.754,8.286,0.1340
+Involvement in root_Seen,0.5903,1.805,0.794,4.099,0.1585
+Marfan syndrome_Yes,0.7433,2.103,0.633,6.987,0.2250
+Chronic Kidney Disease _Yes,0.5627,1.755,0.697,4.419,0.2321
+Neurologic Signs_Yes,-1.2738,0.28,0.03,2.603,0.2630
+Involvement in descending aorta_Seen,0.4664,1.594,0.695,3.656,0.2708
+Rh_Positive,0.752,2.121,0.513,8.764,0.2988
+Neurologic Complications_Seen,0.9214,2.513,0.437,14.442,0.3017
+Hyperlipidemia_Yes,-0.4617,0.63,0.258,1.541,0.3114
+Cooling Temperature(?),0.0394,1.04,0.961,1.126,0.3304
+GFR,-0.0075,0.993,0.978,1.008,0.3330
+Arterial Cannulation_Brachiocephalic,0.9163,2.5,0.389,16.049,0.3341
+Systolic Blood Pressure,0.0065,1.007,0.992,1.021,0.3836
+Aortic Insufficiency_Severe,-0.5034,0.604,0.194,1.879,0.3844
+Cross clamp time (minute),-0.0044,0.996,0.985,1.006,0.3979
+Truma_Yes,-0.9651,0.381,0.038,3.803,0.4110
+Syncope_Yes,-0.5754,0.562,0.132,2.398,0.4367
+Urea,-0.0069,0.993,0.975,1.011,0.4483
+Smoking_Yes,0.3424,1.408,0.563,3.526,0.4646
+Pleural Effusion Complication_Seen,-0.4082,0.665,0.22,2.008,0.4692
+Chest Pain_Yes,-0.8916,0.41,0.036,4.684,0.4731
+Coarctation_Yes,0.8916,2.439,0.214,27.863,0.4731
+Nausea And Vomiting_Yes,0.3431,1.409,0.533,3.73,0.4895
+Fatigue_Yes,0.3526,1.423,0.496,4.079,0.5117
+Mitral Regurgitation_Moderate,0.4643,1.591,0.396,6.397,0.5131
+Mitral Regurgitation_No,0.4643,1.591,0.396,6.397,0.5131
+Shortness of breath_Yes,0.3466,1.414,0.495,4.038,0.5173
+Renal Failure Complication_Seen,0.4953,1.641,0.346,7.774,0.5325
+Bicuspid Aortic Valve_Yes,0.4357,1.546,0.388,6.161,0.5368
+Congenital Heart Disease_Yes,0.4357,1.546,0.388,6.161,0.5368
+Any Intervention in Aortic Valve_Yes,0.2973,1.346,0.493,3.675,0.5618
+Time of Presentation to Surgery(hour),0.0023,1.002,0.995,1.01,0.5639
+Aortic Insufficiency_Moderate,-0.3589,0.698,0.203,2.407,0.5696
+Hemoglobin,0.0584,1.06,0.865,1.299,0.5729
+Surgery Duration(minute),0.0012,1.001,0.996,1.006,0.6251
+Loss of Consciousness_Yes,-0.2624,0.769,0.202,2.926,0.7003
+Bleeding Complication_Seen,-0.2624,0.769,0.202,2.926,0.7003
+Other Surgical Procedure_Yes,0.2059,1.229,0.419,3.606,0.7079
+Aortic Insufficiency_No,0.2877,1.333,0.274,6.496,0.7218
+Perfusion time (minute),-0.0011,0.999,0.992,1.005,0.7364
+Tamponade Complication_Seen,0.1957,1.216,0.362,4.088,0.7516
+Diabetes_Yes,0.1957,1.216,0.362,4.088,0.7516
+Gender_Woman,-0.1318,0.877,0.386,1.989,0.7526
+Any Complications_Seen,0.1231,1.131,0.498,2.569,0.7688
+Tracheostomy Complication_Seen,-0.2478,0.78,0.124,4.9,0.7915
+History of Ischemic Heart Disease_Yes,-0.1374,0.872,0.277,2.742,0.8142
+Weight,0.0025,1.003,0.979,1.026,0.8313
+Aortic Stenosis_No,-0.1782,0.837,0.113,6.204,0.8616
+Any Complications Except Tamponade and Pleural Effusion_Seen,0.069,1.071,0.455,2.521,0.8744
+Arterial Cannulation_Subclavian,0.2231,1.25,0.071,22.132,0.8790
+Pregnancy Related_PostPartum CardioMyopathy,0.1985,1.22,0.074,20.103,0.8896
+Arrest before surgery_Yes,0.1744,1.19,0.072,19.616,0.9029
+History of Cardiac Surgery_Yes,-0.0581,0.944,0.237,3.759,0.9344
+Proximal Procedure_Valve Sparing,-0.018,0.982,0.42,2.299,0.9669
+Height,0.0007,1.001,0.963,1.04,0.9711
+Pulse Rate,0.0004,1.0,0.974,1.027,0.9737
+Arterial Cannulation_Femoral,-0.0153,0.985,0.394,2.463,0.9740
+Arrhythmia Complication_Seen,0.0191,1.019,0.315,3.3,0.9746
+Ejection fraction,0.0007,1.001,0.96,1.043,0.9755
+Infection & Dehiscence Complication_Seen,-0.0132,0.987,0.279,3.489,0.9836
+Mitral Regurgitation_Severe,-20.3455,0.0,0.0,inf,0.9995
+MaritalStatus_Widowed,-22.5773,0.0,0.0,inf,0.9995
+MaritalStatus_Single,-20.2747,0.0,0.0,inf,0.9995
+MaritalStatus_Married,-21.1411,0.0,0.0,inf,0.9995
+Pregnancy Related_Pregnant,22.1316,4088996387.036,0.0,inf,0.9997
+Ischemia Complication_Seen,22.1172,4030607847.369,0.0,inf,0.9997
+Blood Group_AB,-22.382,0.0,0.0,inf,0.9998
+Involvement in ascending aorta_Seen,27.1419,613185592758.338,0.0,inf,1.0000
+Hypotension_Yes,30.1707,12676170581223.52,0.0,inf,1.0000

@@ -1,0 +1,16 @@
+Variable,N,Skew,Kurtosis,P,Normal?
+Age,94,0.121,-0.941,0.0467,No
+GFR,94,-0.162,-0.519,0.3354,Yes
+Height,94,0.228,0.757,0.1559,Yes
+Weight,94,1.191,2.488,0.0001,No
+Time of Presentation to Surgery(hour),94,3.071,10.508,0.0000,No
+Pulse Rate,94,0.305,0.121,0.1281,Yes
+Systolic Blood Pressure,94,0.088,-0.189,0.5951,Yes
+Hemoglobin,94,0.065,-0.1,0.6196,Yes
+Urea,94,1.714,3.686,0.0000,No
+Creatinine,94,2.647,8.917,0.0000,No
+Ejection fraction,94,-0.828,-0.255,0.0000,No
+Surgery Duration(minute),94,0.066,-0.34,0.3290,Yes
+Cooling Temperature(?),94,-0.44,-1.045,0.0000,No
+Perfusion time (minute),94,0.515,-0.145,0.0446,No
+Cross clamp time (minute),94,0.183,-0.228,0.3709,Yes

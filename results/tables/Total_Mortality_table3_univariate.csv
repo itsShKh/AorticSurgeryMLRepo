@@ -1,0 +1,177 @@
+Characteristic,Test,Overall (N = 94),Survived (n = 51),Non-Survival (n = 43),P-Value,Effect Size,Effect Type,P-Adj (BH)
+▼ Gender,Chi-square,,,,0.915,0.011,Cramér's V,1.000
+   Man,,53 (56.4%),28 (54.9%),25 (58.1%),,,,
+   Woman,,41 (43.6%),23 (45.1%),18 (41.9%),,,,
+▼ MaritalStatus,Chi-square,,,,0.232,0.214,Cramér's V,0.992
+   Divorced,,1 (1.1%),0 (0.0%),1 (2.3%),,,,
+   Married,,81 (86.2%),44 (86.3%),37 (86.0%),,,,
+   Single,,6 (6.4%),2 (3.9%),4 (9.3%),,,,
+   Widowed,,6 (6.4%),5 (9.8%),1 (2.3%),,,,
+Age,Student's t,49.50 [36.00 – 61.75],53.16 ± 16.33,45.67 ± 15.11,0.024,0.474,Cohen's d,0.528
+▼ Diabetes,Chi-square,,,,0.995,0.001,Cramér's V,1.000
+   No,,82 (87.2%),45 (88.2%),37 (86.0%),,,,
+   Yes,,12 (12.8%),6 (11.8%),6 (14.0%),,,,
+▼ Hyperlipidemia,Chi-square,,,,0.429,0.082,Cramér's V,0.992
+   No,,65 (69.1%),33 (64.7%),32 (74.4%),,,,
+   Yes,,29 (30.9%),18 (35.3%),11 (25.6%),,,,
+▼ Hypertension,Chi-square,,,,0.055,0.198,Cramér's V,0.709
+   No,,35 (37.2%),14 (27.5%),21 (48.8%),,,,
+   Yes,,59 (62.8%),37 (72.5%),22 (51.2%),,,,
+▼ Chronic Kidney Disease ,Chi-square,,,,0.334,0.100,Cramér's V,0.992
+   No,,69 (73.4%),40 (78.4%),29 (67.4%),,,,
+   Yes,,25 (26.6%),11 (21.6%),14 (32.6%),,,,
+GFR,Student's t,76.83 ± 27.34,79.33 ± 24.61,73.86 ± 30.29,0.336,0.200,Cohen's d,0.992
+▼ Marfan syndrome,Chi-square,,,,0.352,0.096,Cramér's V,0.992
+   No,,81 (86.2%),46 (90.2%),35 (81.4%),,,,
+   Yes,,13 (13.8%),5 (9.8%),8 (18.6%),,,,
+▼ Congenital Heart Disease,Fisher's exact,,,,0.727,0.028,Cramér's V,0.992
+   No,,85 (90.4%),47 (92.2%),38 (88.4%),,,,
+   Yes,,9 (9.6%),4 (7.8%),5 (11.6%),,,,
+▼ Bicuspid Aortic Valve,Fisher's exact,,,,0.727,0.028,Cramér's V,0.992
+   No,,85 (90.4%),47 (92.2%),38 (88.4%),,,,
+   Yes,,9 (9.6%),4 (7.8%),5 (11.6%),,,,
+▼ Coarctation,Fisher's exact,,,,0.591,0.016,Cramér's V,0.992
+   No,,91 (96.8%),50 (98.0%),41 (95.3%),,,,
+   Yes,,3 (3.2%),1 (2.0%),2 (4.7%),,,,
+▼ Smoking,Chi-square,,,,0.618,0.051,Cramér's V,0.992
+   No,,69 (73.4%),39 (76.5%),30 (69.8%),,,,
+   Yes,,25 (26.6%),12 (23.5%),13 (30.2%),,,,
+▼ Truma,Fisher's exact,,,,0.622,0.035,Cramér's V,0.992
+   No,,90 (95.7%),48 (94.1%),42 (97.7%),,,,
+   Yes,,4 (4.3%),3 (5.9%),1 (2.3%),,,,
+▼ Pregnancy Related,Chi-square,,,,0.544,0.114,Cramér's V,0.992
+   No,,91 (96.8%),50 (98.0%),41 (95.3%),,,,
+   PostPartum CardioMyopathy,,2 (2.1%),1 (2.0%),1 (2.3%),,,,
+   Pregnant,,1 (1.1%),0 (0.0%),1 (2.3%),,,,
+▼ History of Cardiac Surgery,Fisher's exact,,,,1.000,0.000,Cramér's V,1.000
+   No,,85 (90.4%),46 (90.2%),39 (90.7%),,,,
+   Yes,,9 (9.6%),5 (9.8%),4 (9.3%),,,,
+▼ History of Ischemic Heart Disease,Chi-square,,,,1.000,0.000,Cramér's V,1.000
+   No,,80 (85.1%),43 (84.3%),37 (86.0%),,,,
+   Yes,,14 (14.9%),8 (15.7%),6 (14.0%),,,,
+Height,Mann–Whitney U,169.21 ± 10.64,170.00 [163.00 – 174.00],169.26 ± 11.10,0.599,-0.063,Rank-biserial r,0.992
+Weight,Mann–Whitney U,70.00 [63.00 – 80.00],70.00 [63.00 – 80.00],74.02 ± 16.85,0.496,-0.082,Rank-biserial r,0.992
+▼ Chest Pain,Fisher's exact,,,,0.591,0.016,Cramér's V,0.992
+   No,,3 (3.2%),1 (2.0%),2 (4.7%),,,,
+   Yes,,91 (96.8%),50 (98.0%),41 (95.3%),,,,
+▼ Shortness of breath,Chi-square,,,,0.699,0.040,Cramér's V,0.992
+   No,,18 (19.1%),11 (21.6%),7 (16.3%),,,,
+   Yes,,76 (80.9%),40 (78.4%),36 (83.7%),,,,
+▼ Syncope,Fisher's exact,,,,0.501,0.045,Cramér's V,0.992
+   No,,85 (90.4%),45 (88.2%),40 (93.0%),,,,
+   Yes,,9 (9.6%),6 (11.8%),3 (7.0%),,,,
+▼ Loss of Consciousness,Fisher's exact,,,,0.750,0.005,Cramér's V,0.992
+   No,,84 (89.4%),45 (88.2%),39 (90.7%),,,,
+   Yes,,10 (10.6%),6 (11.8%),4 (9.3%),,,,
+▼ Fatigue,Chi-square,,,,0.697,0.040,Cramér's V,0.992
+   No,,77 (81.9%),43 (84.3%),34 (79.1%),,,,
+   Yes,,17 (18.1%),8 (15.7%),9 (20.9%),,,,
+▼ Nausea And Vomiting,Chi-square,,,,0.657,0.046,Cramér's V,0.992
+   No,,73 (77.7%),41 (80.4%),32 (74.4%),,,,
+   Yes,,21 (22.3%),10 (19.6%),11 (25.6%),,,,
+▼ Hypotension,Fisher's exact,,,,0.040,0.177,Cramér's V,0.658
+   No,,90 (95.7%),51 (100.0%),39 (90.7%),,,,
+   Yes,,4 (4.3%),0 (0.0%),4 (9.3%),,,,
+▼ Neurologic Signs,Fisher's exact,,,,0.371,0.075,Cramér's V,0.992
+   No,,89 (94.7%),47 (92.2%),42 (97.7%),,,,
+   Yes,,5 (5.3%),4 (7.8%),1 (2.3%),,,,
+Time of Presentation to Surgery(hour),Mann–Whitney U,20.00 [12.00 – 39.50],22.00 [14.00 – 41.50],16.00 [12.00 – 32.00],0.338,0.115,Rank-biserial r,0.992
+Pulse Rate,Student's t,86.73 ± 15.39,86.69 ± 13.64,86.79 ± 17.39,0.974,-0.007,Cohen's d,1.000
+Systolic Blood Pressure,Student's t,136.99 ± 28.19,134.67 ± 26.60,139.74 ± 30.06,0.387,-0.180,Cohen's d,0.992
+Hemoglobin,Student's t,12.96 ± 2.02,12.85 ± 1.93,13.08 ± 2.14,0.577,-0.116,Cohen's d,0.992
+Urea,Mann–Whitney U,38.00 [29.00 – 56.25],41.00 [30.00 – 57.50],35.00 [27.50 – 52.50],0.229,0.145,Rank-biserial r,0.992
+Creatinine,Mann–Whitney U,1.10 [0.90 – 1.40],1.00 [0.90 – 1.30],1.10 [0.90 – 1.40],0.160,-0.168,Rank-biserial r,0.992
+▼ Rh,Fisher's exact,,,,0.336,0.074,Cramér's V,0.992
+   Negative,,10 (10.6%),7 (13.7%),3 (7.0%),,,,
+   Positive,,84 (89.4%),44 (86.3%),40 (93.0%),,,,
+▼ Blood Group,Chi-square,,,,0.006,0.365,Cramér's V,0.186
+   A,,28 (29.8%),21 (41.2%),7 (16.3%),,,,
+   AB,,3 (3.2%),3 (5.9%),0 (0.0%),,,,
+   B,,22 (23.4%),12 (23.5%),10 (23.3%),,,,
+   O,,41 (43.6%),15 (29.4%),26 (60.5%),,,,
+Ejection fraction,Mann–Whitney U,55.00 [42.00 – 55.00],53.00 [42.00 – 55.00],55.00 [42.50 – 55.00],0.724,-0.042,Rank-biserial r,0.992
+▼ Aortic Insufficiency,Chi-square,,,,0.643,0.133,Cramér's V,0.992
+   Mild,,17 (18.1%),8 (15.7%),9 (20.9%),,,,
+   Moderate,,25 (26.6%),14 (27.5%),11 (25.6%),,,,
+   No,,10 (10.6%),4 (7.8%),6 (14.0%),,,,
+   Severe,,42 (44.7%),25 (49.0%),17 (39.5%),,,,
+▼ Aortic Stenosis,Fisher's exact,,,,1.000,0.000,Cramér's V,1.000
+   Mild,,4 (4.3%),2 (3.9%),2 (4.7%),,,,
+   No,,90 (95.7%),49 (96.1%),41 (95.3%),,,,
+▼ Mitral Regurgitation,Chi-square,,,,0.652,0.132,Cramér's V,0.992
+   Mild,,75 (79.8%),42 (82.4%),33 (76.7%),,,,
+   Moderate,,9 (9.6%),4 (7.8%),5 (11.6%),,,,
+   No,,9 (9.6%),4 (7.8%),5 (11.6%),,,,
+   Severe,,1 (1.1%),1 (2.0%),0 (0.0%),,,,
+▼ Involvement in descending aorta,Chi-square,,,,0.372,0.092,Cramér's V,0.992
+   Not Seen,,56 (59.6%),33 (64.7%),23 (53.5%),,,,
+   Seen,,38 (40.4%),18 (35.3%),20 (46.5%),,,,
+▼ Involvement in arch,Chi-square,,,,0.001,0.331,Cramér's V,0.087
+   Not Seen,,30 (31.9%),24 (47.1%),6 (14.0%),,,,
+   Seen,,64 (68.1%),27 (52.9%),37 (86.0%),,,,
+▼ Involvement in ascending aorta,Fisher's exact,,,,0.247,0.106,Cramér's V,0.992
+   Not Seen,,3 (3.2%),3 (5.9%),0 (0.0%),,,,
+   Seen,,91 (96.8%),48 (94.1%),43 (100.0%),,,,
+▼ Involvement in root,Chi-square,,,,0.227,0.125,Cramér's V,0.992
+   Not Seen,,49 (52.1%),30 (58.8%),19 (44.2%),,,,
+   Seen,,45 (47.9%),21 (41.2%),24 (55.8%),,,,
+▼ Arrest before surgery,Fisher's exact,,,,1.000,0.000,Cramér's V,1.000
+   No,,92 (97.9%),50 (98.0%),42 (97.7%),,,,
+   Yes,,2 (2.1%),1 (2.0%),1 (2.3%),,,,
+Surgery Duration(minute),Student's t,333.13 ± 86.17,329.16 ± 87.91,337.84 ± 84.87,0.629,-0.100,Cohen's d,0.992
+▼ Arterial Cannulation,Chi-square,,,,0.763,0.111,Cramér's V,0.992
+   Asc Aorta,,27 (28.7%),15 (29.4%),12 (27.9%),,,,
+   Brachiocephalic,,6 (6.4%),2 (3.9%),4 (9.3%),,,,
+   Femoral,,59 (62.8%),33 (64.7%),26 (60.5%),,,,
+   Subclavian,,2 (2.1%),1 (2.0%),1 (2.3%),,,,
+Cooling Temperature(?),Mann–Whitney U,28.50 [23.25 – 32.75],28.00 [22.00 – 31.00],30.00 [25.00 – 33.00],0.261,-0.135,Rank-biserial r,0.992
+Perfusion time (minute),Mann–Whitney U,140.00 [108.50 – 188.75],138.00 [118.50 – 186.00],140.00 [97.50 – 213.00],0.671,0.052,Rank-biserial r,0.992
+Cross clamp time (minute),Student's t,101.37 ± 40.24,104.59 ± 37.13,97.56 ± 43.78,0.402,0.174,Cohen's d,0.992
+▼ Proximal Procedure,Chi-square,,,,1.000,0.000,Cramér's V,1.000
+   Valve Replacement,,61 (64.9%),33 (64.7%),28 (65.1%),,,,
+   Valve Sparing,,33 (35.1%),18 (35.3%),15 (34.9%),,,,
+▼ Distal Procedure,Chi-square,,,,0.091,0.174,Cramér's V,0.988
+   Ascending,,80 (85.1%),40 (78.4%),40 (93.0%),,,,
+   Ascending + Arch,,14 (14.9%),11 (21.6%),3 (7.0%),,,,
+▼ Any Intervention in Aortic Valve,Chi-square,,,,0.743,0.034,Cramér's V,0.992
+   No,,20 (21.3%),12 (23.5%),8 (18.6%),,,,
+   Yes,,74 (78.7%),39 (76.5%),35 (81.4%),,,,
+▼ Other Surgical Procedure,Chi-square,,,,0.921,0.010,Cramér's V,1.000
+   No,,78 (83.0%),43 (84.3%),35 (81.4%),,,,
+   Yes,,16 (17.0%),8 (15.7%),8 (18.6%),,,,
+▼ Pleural Effusion Complication,Chi-square,,,,0.652,0.047,Cramér's V,0.992
+   Not Seen,,78 (83.0%),41 (80.4%),37 (86.0%),,,,
+   Seen,,16 (17.0%),10 (19.6%),6 (14.0%),,,,
+▼ Pneumothorax Complication,Fisher's exact,,,,0.207,0.087,Cramér's V,0.992
+   Not Seen,,92 (97.9%),51 (100.0%),41 (95.3%),,,,
+   Seen,,2 (2.1%),0 (0.0%),2 (4.7%),,,,
+▼ Tamponade Complication,Chi-square,,,,0.995,0.001,Cramér's V,1.000
+   Not Seen,,82 (87.2%),45 (88.2%),37 (86.0%),,,,
+   Seen,,12 (12.8%),6 (11.8%),6 (14.0%),,,,
+▼ Bleeding Complication,Fisher's exact,,,,0.750,0.005,Cramér's V,0.992
+   Not Seen,,84 (89.4%),45 (88.2%),39 (90.7%),,,,
+   Seen,,10 (10.6%),6 (11.8%),4 (9.3%),,,,
+▼ Ischemia Complication,Fisher's exact,,,,0.457,0.009,Cramér's V,0.992
+   Not Seen,,93 (98.9%),51 (100.0%),42 (97.7%),,,,
+   Seen,,1 (1.1%),0 (0.0%),1 (2.3%),,,,
+▼ Neurologic Complications,Fisher's exact,,,,0.407,0.066,Cramér's V,0.992
+   Not Seen,,88 (93.6%),49 (96.1%),39 (90.7%),,,,
+   Seen,,6 (6.4%),2 (3.9%),4 (9.3%),,,,
+▼ Infection & Dehiscence Complication,Chi-square,,,,1.000,0.000,Cramér's V,1.000
+   Not Seen,,83 (88.3%),45 (88.2%),38 (88.4%),,,,
+   Seen,,11 (11.7%),6 (11.8%),5 (11.6%),,,,
+▼ Arrhythmia Complication,Chi-square,,,,1.000,0.000,Cramér's V,1.000
+   Not Seen,,81 (86.2%),44 (86.3%),37 (86.0%),,,,
+   Seen,,13 (13.8%),7 (13.7%),6 (14.0%),,,,
+▼ Tracheostomy Complication,Fisher's exact,,,,1.000,0.000,Cramér's V,1.000
+   Not Seen,,89 (94.7%),48 (94.1%),41 (95.3%),,,,
+   Seen,,5 (5.3%),3 (5.9%),2 (4.7%),,,,
+▼ Renal Failure Complication,Fisher's exact,,,,0.699,0.024,Cramér's V,0.992
+   Not Seen,,87 (92.6%),48 (94.1%),39 (90.7%),,,,
+   Seen,,7 (7.4%),3 (5.9%),4 (9.3%),,,,
+▼ Any Complications,Chi-square,,,,0.933,0.009,Cramér's V,1.000
+   Not Seen,,54 (57.4%),30 (58.8%),24 (55.8%),,,,
+   Seen,,40 (42.6%),21 (41.2%),19 (44.2%),,,,
+▼ Any Complications Except Tamponade and Pleural Effusion,Chi-square,,,,1.000,0.000,Cramér's V,1.000
+   Not Seen,,62 (66.0%),34 (66.7%),28 (65.1%),,,,
+   Seen,,32 (34.0%),17 (33.3%),15 (34.9%),,,,
